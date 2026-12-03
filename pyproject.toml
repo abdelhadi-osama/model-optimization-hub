@@ -10,6 +10,7 @@ dependencies = [
     "onnx-simplifier==0.4.36",
     "onnxruntime==1.22.0",
     "opencv-python-headless==4.11.0.86",
+    "pandas",
 ]
 
 [project.scripts]
@@ -18,3 +19,5 @@ model-optimization-hub = "model_optimization_hub:main"
 [build-system]
 requires = ["uv_build>=0.12.9,<0.13.0"]
 build-backend = "uv_build"
+[tool.uv]
+package = false
